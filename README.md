@@ -1,4 +1,4 @@
-# Unity3D Industrial Robotics: An Overview
+# Unity3D Industrial Robotics: An Overview of Digital Twins for Robotic Systems
 
 ## ABB IRB 120
 
